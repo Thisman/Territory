@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">Территория — 80 клеток на двоих</title>
+  <desc id="desc">Оранжевый и бирюзовый флаги на острове из шестиугольников, как в главном меню игры.</desc>
+  <defs>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.5" fill="#d8dacf"/>
+    </pattern>
+    <path id="face" d="M-43-19 0-38 43-19V19L0 38-43 19Z"/>
+    <path id="left" d="M-43 19 0 38V74L-43 55Z"/>
+    <path id="right" d="M0 38 43 19V55L0 74Z"/>
+    <g id="sand">
+      <path d="M-43 19 0 38V58L-43 39Z" fill="#dcdccb"/>
+      <path d="M0 38 43 19V39L0 58Z" fill="#bbbcae"/>
+      <use xlink:href="#face" fill="#fffcf0"/>
+      <path d="M-9 0-2-3 5 0-2 3Z M6 6 10 4 14 6 10 8Z" fill="#d4d4c6" stroke="none"/>
+    </g>
+    <g id="orange">
+      <use xlink:href="#left" fill="#e45932"/>
+      <use xlink:href="#right" fill="#b94729"/>
+      <use xlink:href="#face" fill="#f56940"/>
+    </g>
+    <g id="teal">
+      <use xlink:href="#left" fill="#148580"/>
+      <use xlink:href="#right" fill="#116663"/>
+      <use xlink:href="#face" fill="#209c99"/>
+    </g>
+    <g id="flag">
+      <path d="M0-1 16-8 39-2 16 6Z" fill="currentColor" stroke="none"/>
+      <ellipse rx="12" ry="6" fill="#fffef9" stroke-width="3"/>
+      <path d="M0 0V-104" stroke-width="5"/>
+      <path d="M2-97C30-111 46-83 74-97V-54C46-40 30-68 2-54Z"/>
+      <path d="M18-100Q28-100 38-96V-56Q29-59 18-60Z" fill="currentColor" stroke="none"/>
+      <path d="M39-87 49-81V-69L39-63 29-69V-81Z" fill="#fffef9" stroke="none"/>
+      <circle cy="-105" r="5" fill="#192521"/>
+    </g>
+  </defs>
+  <rect width="1200" height="420" rx="24" fill="#f6f5ee"/>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#192521">
+    <text x="60" y="221" font-family="Segoe UI Black, Segoe UI, Arial, sans-serif" font-size="96" font-weight="900" letter-spacing="-3">Территория</text>
+    <text x="65" y="285" font-size="40" font-weight="500">80 клеток на двоих</text>
+  </g>
+  <!-- Same seven rows and flag locations as island() in src/art.rs. -->
+  <g transform="translate(900 206) scale(.74)" stroke="#192521" stroke-width="2.4" stroke-linejoin="round">
+    <ellipse rx="335" ry="246" fill="url(#dots)" stroke="none"/>
+    <path d="M-299 45-132-164H132L312 46 132 253H-132Z" fill="#d6d6c7" stroke="none"/>
+    <g transform="translate(0 -174)">
+      <use xlink:href="#sand" x="-132" y="0"/>
+      <use xlink:href="#teal" x="-44" y="-16"/>
+      <use xlink:href="#teal" x="44" y="-16"/>
+      <use xlink:href="#sand" x="132" y="0"/>
+    </g>
+    <g transform="translate(0 -116)">
+      <use xlink:href="#sand" x="-176" y="0"/>
+      <use xlink:href="#sand" x="-88" y="0"/>
+      <use xlink:href="#teal" x="0" y="-16"/>
+      <use xlink:href="#teal" x="88" y="-16"/>
+      <use xlink:href="#sand" x="176" y="0"/>
+    </g>
+    <g transform="translate(0 -58)">
+      <use xlink:href="#orange" x="-220" y="-16"/>
+      <use xlink:href="#sand" x="-132" y="0"/>
+      <use xlink:href="#sand" x="-44" y="0"/>
+      <use xlink:href="#teal" x="44" y="-16"/>
+      <use xlink:href="#teal" x="132" y="-16"/>
+      <use xlink:href="#sand" x="220" y="0"/>
+    </g>
+    <g transform="translate(0 0)">
+      <use xlink:href="#orange" x="-264" y="-16"/>
+      <use xlink:href="#orange" x="-176" y="-16"/>
+      <use xlink:href="#orange" x="-88" y="-16"/>
+      <use xlink:href="#sand" x="0" y="0"/>
+      <use xlink:href="#teal" x="88" y="-16"/>
+      <use xlink:href="#teal" x="176" y="-16"/>
+      <use xlink:href="#teal" x="264" y="-16"/>
+    </g>
+    <g transform="translate(0 58)">
+      <use xlink:href="#sand" x="-220" y="0"/>
+      <use xlink:href="#orange" x="-132" y="-16"/>
+      <use xlink:href="#orange" x="-44" y="-16"/>
+      <use xlink:href="#sand" x="44" y="0"/>
+      <use xlink:href="#sand" x="132" y="0"/>
+      <use xlink:href="#sand" x="220" y="0"/>
+    </g>
+    <g transform="translate(0 116)">
+      <use xlink:href="#sand" x="-176" y="0"/>
+      <use xlink:href="#sand" x="-88" y="0"/>
+      <use xlink:href="#orange" x="0" y="-16"/>
+      <use xlink:href="#orange" x="88" y="-16"/>
+      <use xlink:href="#sand" x="176" y="0"/>
+    </g>
+    <g transform="translate(0 174)">
+      <use xlink:href="#sand" x="-132" y="0"/>
+      <use xlink:href="#sand" x="-44" y="0"/>
+      <use xlink:href="#orange" x="44" y="-16"/>
+      <use xlink:href="#sand" x="132" y="0"/>
+    </g>
+    <use xlink:href="#flag" x="-176" y="-16" fill="#f56940" color="#99351c"/>
+    <use xlink:href="#flag" x="88" y="-132" fill="#209c99" color="#106561"/>
+  </g>
+</svg>

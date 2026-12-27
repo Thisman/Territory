@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1200" height="468" viewBox="0 0 1200 468" role="img" aria-labelledby="title desc">
+  <title id="title">Победа бирюзового игрока со счётом 29:23</title>
+  <desc id="desc">Ярким цветом показаны крупнейшие секторы. У оранжевого в сектор вошли 23 из 32 клеток, у бирюзового — 29 из 30.</desc>
+  <defs>
+    <path id="hex" d="M0-24 20.785-12V12L0 24-20.785 12V-12Z"/>
+    <use id="free" xlink:href="#hex" fill="#e0e3d8"/>
+    <use id="orange" xlink:href="#hex" fill="#f56940"/>
+    <use id="teal" xlink:href="#hex" fill="#209c99"/>
+    <use id="other-orange" xlink:href="#hex" fill="#fbc4a9"/>
+    <use id="other-teal" xlink:href="#hex" fill="#a4d9d5"/>
+  </defs>
+  <rect width="1200" height="468" rx="24" fill="#f6f5ee"/>
+  <!-- Final position after 19 moves. Row order matches Board::grid in src/game.rs. -->
+  <g id="board" transform="translate(600 234)">
+    <g transform="translate(0 -175.5)">
+      <use xlink:href="#other-orange" x="-123.75"/>
+      <use xlink:href="#other-orange" x="-78.75"/>
+      <use xlink:href="#other-orange" x="-33.75"/>
+      <use xlink:href="#free" x="11.25"/>
+      <use xlink:href="#free" x="56.25"/>
+      <use xlink:href="#free" x="101.25"/>
+    </g>
+    <g transform="translate(0 -136.5)">
+      <use xlink:href="#other-orange" x="-146.25"/>
+      <use xlink:href="#other-orange" x="-101.25"/>
+      <use xlink:href="#other-orange" x="-56.25"/>
+      <use xlink:href="#other-orange" x="-11.25"/>
+      <use xlink:href="#other-orange" x="33.75"/>
+      <use xlink:href="#teal" x="78.75"/>
+      <use xlink:href="#teal" x="123.75"/>
+    </g>
+    <g transform="translate(0 -97.5)">
+      <use xlink:href="#teal" x="-168.75"/>
+      <use xlink:href="#teal" x="-123.75"/>
+      <use xlink:href="#other-orange" x="-78.75"/>
+      <use xlink:href="#free" x="-33.75"/>
+      <use xlink:href="#teal" x="11.25"/>
+      <use xlink:href="#teal" x="56.25"/>
+      <use xlink:href="#teal" x="101.25"/>
+      <use xlink:href="#teal" x="146.25"/>
+    </g>
+    <g transform="translate(0 -58.5)">
+      <use xlink:href="#teal" x="-191.25"/>
+      <use xlink:href="#teal" x="-146.25"/>
+      <use xlink:href="#teal" x="-101.25"/>
+      <use xlink:href="#teal" x="-56.25"/>
+      <use xlink:href="#teal" x="-11.25"/>
+      <use xlink:href="#teal" x="33.75"/>
+      <use xlink:href="#teal" x="78.75"/>
+      <use xlink:href="#teal" x="123.75"/>
+      <use xlink:href="#teal" x="168.75"/>
+    </g>
+    <g transform="translate(0 -19.5)">
+      <use xlink:href="#free" x="-213.75"/>
+      <use xlink:href="#teal" x="-168.75"/>
+      <use xlink:href="#teal" x="-123.75"/>
+      <use xlink:href="#teal" x="-78.75"/>
+      <use xlink:href="#teal" x="-33.75"/>
+      <use xlink:href="#orange" x="11.25"/>
+      <use xlink:href="#teal" x="56.25"/>
+      <use xlink:href="#teal" x="101.25"/>
+      <use xlink:href="#teal" x="146.25"/>
+      <use xlink:href="#free" x="191.25"/>
+    </g>
+    <g transform="translate(0 19.5)">
+      <use xlink:href="#teal" x="-191.25"/>
+      <use xlink:href="#teal" x="-146.25"/>
+      <use xlink:href="#free" x="-101.25"/>
+      <use xlink:href="#free" x="-56.25"/>
+      <use xlink:href="#orange" x="-11.25"/>
+      <use xlink:href="#orange" x="33.75"/>
+      <use xlink:href="#orange" x="78.75"/>
+      <use xlink:href="#orange" x="123.75"/>
+      <use xlink:href="#teal" x="168.75"/>
+      <use xlink:href="#teal" x="213.75"/>
+    </g>
+    <g transform="translate(0 58.5)">
+      <use xlink:href="#free" x="-168.75"/>
+      <use xlink:href="#orange" x="-123.75"/>
+      <use xlink:href="#other-teal" x="-78.75"/>
+      <use xlink:href="#orange" x="-33.75"/>
+      <use xlink:href="#orange" x="11.25"/>
+      <use xlink:href="#orange" x="56.25"/>
+      <use xlink:href="#orange" x="101.25"/>
+      <use xlink:href="#orange" x="146.25"/>
+      <use xlink:href="#teal" x="191.25"/>
+    </g>
+    <g transform="translate(0 97.5)">
+      <use xlink:href="#orange" x="-146.25"/>
+      <use xlink:href="#orange" x="-101.25"/>
+      <use xlink:href="#orange" x="-56.25"/>
+      <use xlink:href="#orange" x="-11.25"/>
+      <use xlink:href="#orange" x="33.75"/>
+      <use xlink:href="#free" x="78.75"/>
+      <use xlink:href="#orange" x="123.75"/>
+      <use xlink:href="#free" x="168.75"/>
+    </g>
+    <g transform="translate(0 136.5)">
+      <use xlink:href="#orange" x="-123.75"/>
+      <use xlink:href="#orange" x="-78.75"/>
+      <use xlink:href="#orange" x="-33.75"/>
+      <use xlink:href="#orange" x="11.25"/>
+      <use xlink:href="#orange" x="56.25"/>
+      <use xlink:href="#orange" x="101.25"/>
+      <use xlink:href="#free" x="146.25"/>
+    </g>
+    <g transform="translate(0 175.5)">
+      <use xlink:href="#free" x="-101.25"/>
+      <use xlink:href="#free" x="-56.25"/>
+      <use xlink:href="#free" x="-11.25"/>
+      <use xlink:href="#free" x="33.75"/>
+      <use xlink:href="#free" x="78.75"/>
+      <use xlink:href="#free" x="123.75"/>
+    </g>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle" fill="#192521">
+    <g transform="translate(178 0)">
+      <use xlink:href="#orange" y="111"/>
+      <text y="262" font-size="132" font-weight="800" fill="#99351c">23</text>
+      <text y="335" font-size="38">из 32 клеток</text>
+    </g>
+    <g transform="translate(1022 0)">
+      <use xlink:href="#teal" y="111"/>
+      <text y="262" font-size="132" font-weight="800" fill="#106561">29</text>
+      <text y="335" font-size="38">из 30 клеток</text>
+    </g>
+  </g>
+</svg>
