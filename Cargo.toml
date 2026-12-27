@@ -1,0 +1,14 @@
+[package]
+name = "territory"
+version = "1.0.0"
+edition = "2024"
+
+[dependencies]
+macroquad = { version = "0.4", features = ["audio"] }
+
+[profile.release]
+strip = true
+lto = "thin"
+
+[build-dependencies]
+winresource = "0.1"
